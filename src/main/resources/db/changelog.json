@@ -1,0 +1,27 @@
+{
+  "databaseChangeLog": [
+    {
+      "changeSet": {
+        "id": "1",
+        "author": "marvin (DerFrZocker)",
+        "changes": [
+          {
+            "createCollection": {
+              "collectionName": "test_collection"
+            }
+          },
+          {
+            "insertOne": {
+              "collectionName": "test_collection",
+              "document": {
+                "name": "test_document",
+                "status": "active",
+                "timestamp": "2026-04-14T20:59:00Z"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
